@@ -1,0 +1,8 @@
+# Training / offline validation (choose versions compatible with your CUDA and JetPack)
+numpy
+opencv-python
+PyYAML
+torch
+torchvision
+# Jetson TensorRT inference
+pycuda

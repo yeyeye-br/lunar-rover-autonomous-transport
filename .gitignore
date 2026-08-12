@@ -1,0 +1,43 @@
+# ROS / Catkin generated files
+build/
+devel/
+install/
+logs/
+.catkin_tools/
+
+# Python caches and local settings
+__pycache__/
+*.py[cod]
+*.log
+.env
+.vscode/
+
+# Large model artifacts and deployment binaries (distribute separately)
+*.pt
+*.pth
+*.onnx
+*.engine
+*.wts
+*.kmodel
+*.trt
+*.so
+*.dll
+
+# Captured robot data and training datasets
+*.bag
+*.db3
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.jpeg
+*.png
+*.bmp
+datasets/
+runs/
+weights/
+
+# Jetson / TensorRT build outputs
+*.o
+*.a
+*.out

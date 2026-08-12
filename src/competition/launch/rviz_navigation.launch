@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<launch>
+    <!--是否使用仿真-->
+    <arg name="sim"         default="false" />
+    <arg name="robot_name"  default="/"/>
+
+    <group if="$(eval robot_name != '/')">
+        <node pkg="rviz" type="rviz" name="rviz" required="true" args="-d $(find competition)/rviz/position_correction_pick.rviz">
+            <env name="LIBGL_ALWAYS_SOFTWARE" value="1"/>
+            <env name="LIBGL_DRI3_DISABLE" value="1"/>
+            <env name="OGRE_RTT_MODE" value="Copy"/>
+            <env name="QT_X11_NO_MITSHM" value="1"/>
+        </node>
+    </group>
+    <group if="$(eval robot_name == '/')">
+        <node pkg="rviz" type="rviz" name="rviz" required="true" args="-d $(find competition)/rviz/position_correction_pick.rviz">
+            <env name="LIBGL_ALWAYS_SOFTWARE" value="1"/>
+            <env name="LIBGL_DRI3_DISABLE" value="1"/>
+            <env name="OGRE_RTT_MODE" value="Copy"/>
+            <env name="QT_X11_NO_MITSHM" value="1"/>
+        </node>
+    </group>
+</launch>

@@ -1,0 +1,25 @@
+# Common costmap parameters.
+robot_radius: 0.165
+# footprint: [[-0.17, -0.13], [-0.17, 0.13], [0.17, 0.13], [0.17, -0.13]]
+
+obstacle_layer:
+  enabled: true
+  combination_method: 1
+  track_unknown_space: false
+  obstacle_range: 2.5
+  raytrace_range: 3.8
+  observation_sources: scan_filtered
+  scan_filtered: {
+    observation_persistence: 0.0,
+    max_obstacle_height: 0.6,
+    min_obstacle_height: 0.0,
+    data_type: LaserScan,
+    topic: /scan,
+    marking: true,
+    clearing: true,
+    inf_is_valid: true
+  }
+
+static_layer:
+  enabled: true
+  map_topic: "/map"

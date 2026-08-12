@@ -1,0 +1,67 @@
+offset:
+- -0.01
+- 0.001
+- -0.03
+pick_location_time:
+- 3.1
+pick_stop_pixel_coordinate:
+- 386
+- 156
+place_stop_pixel_coordinate:
+- 320
+- 400
+ramp_calibration:
+- 620
+- 69.817646965
+- 68.34124611660053
+ramp_flat:
+- 0.5395996570587158
+- 1.4622641801834106
+ramp_up_pixel_coordinate:
+- 400
+- 150
+shape_dist: 235.0
+target_yolo_timeout: 12.0
+target_yolo_grace_time: 3.0
+pick_timeout: 15.0
+pick_retreat_enabled: true
+pick_retreat_speed: 0.6
+pick_retreat_duration: 1.0
+pick_retreat_settle_time: 0.08
+nav_adjust_timeout: 1.0
+nav_adjust_xy_tolerance: 0.05
+nav_adjust_yaw_tolerance: 0.10
+nav_retry_count: 2
+nav_retry_no_progress_time: 8.0
+nav_retry_progress_epsilon: 0.03
+pick_stable_required_frames: 1
+pick_max_stable_center_jump_px: 35
+pick_max_stable_depth_jump_mm: 25
+pick_sync_queue_size: 5
+pick_sync_slop: 0.12
+box_grasp_angle_enabled: true
+box_grasp_angle_gain: 1.36
+box_grasp_angle_offset: 0.0
+box_grasp_angle_deadband: 5.0
+box_grasp_angle_max: 85.0
+box_grasp_angle_stable_frames: 2
+box_grasp_angle_stable_jump: 18.0
+shape_flat:
+- 0.9750000238418579
+- 1.0229507684707642
+up_ramp_time:
+- 3.3
+scene_card_enabled: true
+scene_card_timeout: 12.0
+scene_card_grace_time: 3.0
+scene_card_hold_time: 1.2
+scene_card_waypoints:
+- - 1.2
+  - -0.18
+  - 0
+- - 1.34
+  - -3.18
+  - -90
+- - 0.42
+  - -3.185
+  - -181
